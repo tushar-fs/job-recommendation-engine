@@ -1,0 +1,25 @@
+# Data & model artifacts (generated, not source)
+data/raw_interactions.csv
+data/processed/
+ncf_model.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Spark logs
+metastore_db/
+derby.log
+spark-warehouse/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store

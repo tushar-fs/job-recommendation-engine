@@ -1,0 +1,10 @@
+# Core
+numpy
+pandas
+torch
+pyspark
+fastapi
+uvicorn
+
+# Dev / QoL
+tqdm
